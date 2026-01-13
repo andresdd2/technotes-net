@@ -1,0 +1,223 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Infrastructure/TECHNOTES.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/TECHNOTES.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/TECHNOTES.Application.csproj",
+        "projectName": "TECHNOTES.Application",
+        "projectPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/TECHNOTES.Application.csproj",
+        "packagesPath": "/Users/andres/.nuget/packages/",
+        "outputPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/andres/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Domain/TECHNOTES.Domain.csproj": {
+                "projectPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Domain/TECHNOTES.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Mapster": {
+              "target": "Package",
+              "version": "[7.4.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.1.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Domain/TECHNOTES.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Domain/TECHNOTES.Domain.csproj",
+        "projectName": "TECHNOTES.Domain",
+        "projectPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Domain/TECHNOTES.Domain.csproj",
+        "packagesPath": "/Users/andres/.nuget/packages/",
+        "outputPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/andres/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Infrastructure/TECHNOTES.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Infrastructure/TECHNOTES.Infrastructure.csproj",
+        "projectName": "TECHNOTES.Infrastructure",
+        "projectPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Infrastructure/TECHNOTES.Infrastructure.csproj",
+        "packagesPath": "/Users/andres/.nuget/packages/",
+        "outputPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/andres/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/TECHNOTES.Application.csproj": {
+                "projectPath": "/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/TECHNOTES.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

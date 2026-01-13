@@ -1,0 +1,12 @@
+using System;
+using TECHNOTES.Domain.Abstractions;
+
+namespace TECHNOTES.Domain.Notes;
+
+public class Note : Entity
+{
+  public required string Title { get; set; }
+  public string? Content { get; set; }
+  public DateTime? PublishedAt { get; set; }
+  public bool IsPublished { get; set; } = false;
+}

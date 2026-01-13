@@ -1,0 +1,15 @@
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/bin/Debug/net9.0/TECHNOTES.Application.deps.json
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/bin/Debug/net9.0/TECHNOTES.Application.dll
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/bin/Debug/net9.0/TECHNOTES.Application.pdb
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/bin/Debug/net9.0/TECHNOTES.Domain.dll
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/bin/Debug/net9.0/TECHNOTES.Domain.pdb
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTES.Application.csproj.AssemblyReference.cache
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTES.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTES.Application.AssemblyInfoInputs.cache
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTES.Application.AssemblyInfo.cs
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTES.Application.csproj.CoreCompileInputs.cache
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTE.151686F4.Up2Date
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTES.Application.dll
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/refint/TECHNOTES.Application.dll
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/TECHNOTES.Application.pdb
+/Users/andres/Documents/Cursos/csharp/fullstack/TECHNOTES.Application/obj/Debug/net9.0/ref/TECHNOTES.Application.dll
